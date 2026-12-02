@@ -1,10 +1,10 @@
 {
-    "updateTime": "2026-12-01 14:00:08",
-    "maBiasRatio": -7.61,
-    "buffettIndicator": 539.2,
-    "tsmcAdrPremium": 5.29,
-    "foreignShorts": -109983,
-    "marginMaintenance": 197.7,
-    "marketBreadth": 40.0,
+    "updateTime": "2026-12-02 10:03:18",
+    "maBiasRatio": -6.84,
+    "buffettIndicator": 543.8,
+    "tsmcAdrPremium": null,
+    "foreignShorts": -110584,
+    "marginMaintenance": 198.3,
+    "marketBreadth": 50.0,
     "bigWhaleHoldingRatio": null
 }
